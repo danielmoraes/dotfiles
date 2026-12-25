@@ -9,9 +9,9 @@ catalogs:
     '@elgato/streamdeck':
       specifier: ^2.0.0
       version: 2.1.2
-    '@types/ws':
-      specifier: ^8.5.12
-      version: 8.18.1
+    '@types/node':
+      specifier: ^24.3.1
+      version: 24.19.5
     tsdown:
       specifier: ^0.23.0
       version: 0.23.12
@@ -21,9 +21,6 @@ catalogs:
     vite-plus:
       specifier: ^0.3.0
       version: 0.3.3
-    ws:
-      specifier: ^8.18.0
-      version: 8.21.3
 
 importers:
 
@@ -74,7 +71,7 @@ importers:
         version: 24.19.5
       '@types/ws':
         specifier: 'catalog:'
-        version: 8.18.1
+        version: 8.18.2
       tsdown:
         specifier: 'catalog:'
         version: 0.23.12(typescript@7.1.2)
@@ -86,7 +83,7 @@ importers:
         version: 0.3.3(@types/node@24.19.5)(typescript@7.1.2)
       ws:
         specifier: 'catalog:'
-        version: 8.21.3
+        version: 8.23.4
 
   streamdeck/plugins/commands:
     dependencies:
@@ -102,7 +99,7 @@ importers:
         version: 24.19.5
       '@types/ws':
         specifier: 'catalog:'
-        version: 8.18.1
+        version: 8.18.2
       tsdown:
         specifier: 'catalog:'
         version: 0.23.12(typescript@7.1.2)
@@ -114,7 +111,7 @@ importers:
         version: 0.3.3(@types/node@24.19.5)(typescript@7.1.2)
       ws:
         specifier: 'catalog:'
-        version: 8.21.3
+        version: 8.23.4
 
   streamdeck/plugins/cswap:
     dependencies:
@@ -127,7 +124,7 @@ importers:
         version: 24.19.5
       '@types/ws':
         specifier: 'catalog:'
-        version: 8.18.1
+        version: 8.18.2
       tsdown:
         specifier: 'catalog:'
         version: 0.23.12(typescript@7.1.2)
@@ -139,7 +136,7 @@ importers:
         version: 0.3.3(@types/node@24.19.5)(typescript@7.1.2)
       ws:
         specifier: 'catalog:'
-        version: 8.21.3
+        version: 8.23.4
 
   streamdeck/plugins/github-stats:
     dependencies:
@@ -155,7 +152,7 @@ importers:
         version: 24.19.5
       '@types/ws':
         specifier: 'catalog:'
-        version: 8.18.1
+        version: 8.18.2
       tsdown:
         specifier: 'catalog:'
         version: 0.23.12(typescript@7.1.2)
@@ -167,7 +164,7 @@ importers:
         version: 0.3.3(@types/node@24.19.5)(typescript@7.1.2)
       ws:
         specifier: 'catalog:'
-        version: 8.21.3
+        version: 8.23.4
 
   streamdeck/plugins/jira:
     dependencies:
@@ -183,7 +180,7 @@ importers:
         version: 24.19.5
       '@types/ws':
         specifier: 'catalog:'
-        version: 8.18.1
+        version: 8.18.2
       tsdown:
         specifier: 'catalog:'
         version: 0.23.12(typescript@7.1.2)
@@ -195,7 +192,7 @@ importers:
         version: 0.3.3(@types/node@24.19.5)(typescript@7.1.2)
       ws:
         specifier: 'catalog:'
-        version: 8.21.3
+        version: 8.23.4
 
   streamdeck/plugins/sessions:
     dependencies:
@@ -208,7 +205,7 @@ importers:
         version: 24.19.5
       '@types/ws':
         specifier: 'catalog:'
-        version: 8.18.1
+        version: 8.18.2
       tsdown:
         specifier: 'catalog:'
         version: 0.23.12(typescript@7.1.2)
@@ -220,7 +217,7 @@ importers:
         version: 0.3.3(@types/node@24.19.5)(typescript@7.1.2)
       ws:
         specifier: 'catalog:'
-        version: 8.21.3
+        version: 8.23.4
 
   streamdeck/plugins/slack-unread:
     dependencies:
@@ -236,7 +233,7 @@ importers:
         version: 24.19.5
       '@types/ws':
         specifier: 'catalog:'
-        version: 8.18.1
+        version: 8.18.2
       tsdown:
         specifier: 'catalog:'
         version: 0.23.12(typescript@7.1.2)
@@ -248,7 +245,7 @@ importers:
         version: 0.3.3(@types/node@24.19.5)(typescript@7.1.2)
       ws:
         specifier: 'catalog:'
-        version: 8.21.3
+        version: 8.23.4
 
   streamdeck/plugins/weekly-metrics:
     dependencies:
@@ -267,7 +264,7 @@ importers:
         version: 24.19.5
       '@types/ws':
         specifier: 'catalog:'
-        version: 8.18.1
+        version: 8.18.2
       tsdown:
         specifier: 'catalog:'
         version: 0.23.12(typescript@7.1.2)
@@ -279,7 +276,7 @@ importers:
         version: 0.3.3(@types/node@24.19.5)(typescript@7.1.2)
       ws:
         specifier: 'catalog:'
-        version: 8.21.3
+        version: 8.23.4
 
   streamdeck/profiles:
     devDependencies:
@@ -780,8 +777,8 @@ packages:
   '@types/node@24.19.5':
     resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
 
-  '@types/ws@8.18.1':
-    resolution: {integrity: sha512-ThVF6DCVhA8kUGy+aazFQ4kXQ7E1Ty7A3ypFOe0IcJV8O/M511G99AW24irKrW56Wt44yG9+ij8FaqoBGkuBXg==}
+  '@types/ws@8.18.2':
+    resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
   '@typescript/typescript-aix-ppc64@7.1.2':
     resolution: {integrity: sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==}
@@ -1728,8 +1725,8 @@ packages:
     engines: {node: '>=8'}
     hasBin: true
 
-  ws@8.21.3:
-    resolution: {integrity: sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1784,7 +1781,7 @@ snapshots:
     dependencies:
       '@elgato/schemas': 0.4.16
       '@elgato/utils': 0.6.0
-      ws: 8.21.3
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -2025,7 +2022,7 @@ snapshots:
     dependencies:
       undici-types: 7.24.6
 
-  '@types/ws@8.18.1':
+  '@types/ws@8.18.2':
     dependencies:
       '@types/node': 24.19.5
 
@@ -2114,7 +2111,7 @@ snapshots:
       sirv: 3.0.2
       tinyrainbow: 3.1.1
       vitest: 4.1.11(@types/node@24.19.5)(@vitest/browser-preview@4.1.11)(@voidzero-dev/vite-plus-core@0.3.3(@types/node@24.19.5)(typescript@7.1.2))
-      ws: 8.21.3
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - msw
@@ -2758,7 +2755,7 @@ snapshots:
       siginfo: 2.0.0
       stackback: 0.0.2
 
-  ws@8.21.3: {}
+  ws@8.23.4: {}
 
   yuku-ast@0.9.5:
     dependencies:
